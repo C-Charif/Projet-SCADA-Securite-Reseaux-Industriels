@@ -1,0 +1,10 @@
+# Fichiers systeme Windows 
+Thumbs.db 
+Desktop.ini 
+*.tmp 
+~$* 
+# Fichiers executables 
+*.exe 
+*.dll 
+# Archives lourdes (si tu veux les exclure) 
+# *.zip 
